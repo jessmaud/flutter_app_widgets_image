@@ -9,11 +9,14 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       home: Scaffold(
-        body: Center(
-          child: Text('Hello World!'),
+        appBar: AppBar(
+          title: Text('atelier 3'),
+          centerTitle: true,
+          backgroundColor: Colors.blueGrey,
         ),
+        body: Center(child: Text('Hello Bienvenue dans cet atelier!')),
       ),
     );
   }
